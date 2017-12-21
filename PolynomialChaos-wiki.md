@@ -1,5 +1,3 @@
-# PolynomialChaos wiki
-
 ## About
 
 The `PolynomialChaos` Mathematica package provides various routines to work with generalized polynomial chaos (gPC).
